@@ -1,4 +1,5 @@
 package pages;
+import extensions.CommonExtensions;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 
