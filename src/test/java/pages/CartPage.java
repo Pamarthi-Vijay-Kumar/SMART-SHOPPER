@@ -42,7 +42,5 @@ public class CartPage {
 
         CommonExtensions.click(driver, continueShopping);
 
-        // Uncomment when you want to proceed to checkout
-        // CommonExtensions.click(driver, checkout
     }
 }
