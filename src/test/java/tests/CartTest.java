@@ -5,7 +5,7 @@ import org.testng.annotations.BeforeMethod;
 import org.testng.annotations.Test;
 import pages.CartPage;
 
-public class CartTest extends Configuration {
+public class CartTest extends BaseTest {
     CartPage cp;
 
     @BeforeMethod

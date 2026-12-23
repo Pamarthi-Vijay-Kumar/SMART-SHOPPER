@@ -17,7 +17,6 @@ public class LoginPage {
     }
     public void enterUsername(String username)
     {
-
         CommonExtensions.enter(driver,txtusername,username);
     }
     public void enterPassword(String password)

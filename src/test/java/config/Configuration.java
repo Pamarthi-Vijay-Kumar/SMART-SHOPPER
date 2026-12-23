@@ -15,10 +15,7 @@ public class Configuration {
         driver=new ChromeDriver();
         driver.manage().window().maximize();
         driver.navigate().to("https://www.saucedemo.com/");
-        LoginPage lp=new LoginPage(driver);
-        lp.enterUsername("standard_user");
-        lp.enterPassword("secret_sauce");
-        lp.clickLogin();
+
     }
 
     @AfterMethod
