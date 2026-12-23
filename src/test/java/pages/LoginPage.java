@@ -1,4 +1,7 @@
 package pages;
 
-public class LoginPage {
+import org.openqa.selenium.WebElement;
+
+public class LoginPage
+{
 }
