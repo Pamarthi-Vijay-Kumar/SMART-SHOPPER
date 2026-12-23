@@ -20,27 +20,5 @@ public class CartPage {
     By Checkout=By.xpath("//*[@id=\"checkout\"]");
     public void cartDetails() {
 
-        System.out.println("Cart Title: " +
-                CommonExtensions.print(driver, cartTitle));
-
-        System.out.println("Quantity: " +
-                CommonExtensions.print(driver, quantity));
-
-        System.out.println("Description: " +
-                CommonExtensions.print(driver, description));
-
-        System.out.println("Product Name: " +
-                CommonExtensions.print(driver, productName));
-
-        System.out.println("Product Description: " +
-                CommonExtensions.print(driver, productDescription));
-
-        System.out.println("Product Price: " +
-                CommonExtensions.print(driver, productPrice));
-
-        CommonExtensions.click(driver, productRemove);
-
-        CommonExtensions.click(driver, continueShopping);
-
     }
 }
