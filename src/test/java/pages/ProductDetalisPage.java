@@ -7,4 +7,7 @@ public class ProductDetalisPage {
     public ProductDetalisPage(WebDriver driver){
         this.driver=driver;
     }
+
+
+
 }
