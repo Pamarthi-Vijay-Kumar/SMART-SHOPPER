@@ -10,7 +10,7 @@ public class CartPage {
     }
     
     By carttitle=By.xpath("//*[@id=\"header_container\"]/div[2]/span");
-    By Qunatity=By.xpath("//*[@id=\"cart_contents_container\"]/div/div[1]/div[1]");
+    By Qunatity=By.xpath("//*[@id=\"cart_contents_container\"]/div/div[1]/div[3]/div[1]");
 
     By ProductName=By.xpath("//*[@id=\"item_4_title_link\"]/div");
     By ProductPrice=By.xpath("//*[@id=\"cart_contents_container\"]/div/div[1]/div[3]/div[2]/div[2]/div");
