@@ -14,6 +14,7 @@ public class LoginTest extends Configuration {
         lp.enterUsername("standard_user");
         lp.enterPassword("secret_sauce");
         lp.clickLogin();
+        lp.accept();
     }
 
 }

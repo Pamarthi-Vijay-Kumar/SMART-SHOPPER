@@ -1,5 +1,6 @@
 package extensions;
 
+import org.openqa.selenium.Alert;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
@@ -86,5 +87,8 @@ public class CommonExtensions {
         WebElement element = visible(driver, locator);
         System.out.println(element.getText());
     }
-
+    public static void acceptAllert(WebDriver driver){
+        wait(driver).until(ExpectedConditions.alertIsPresent());
+        driver.switchTo().alert().accept();
+    }
 }

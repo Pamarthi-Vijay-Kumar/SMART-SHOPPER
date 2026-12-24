@@ -12,5 +12,6 @@ public class BaseTest extends Configuration {
         lp.enterUsername("visual_user");
         lp.enterPassword("secret_sauce");
         lp.clickLogin();
+        lp.accept();
     }
 }

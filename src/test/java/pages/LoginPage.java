@@ -36,6 +36,9 @@ public class LoginPage {
         clickLogin();
 
     }
+    public void accept(){
+        CommonExtensions.acceptAllert(driver);
+    }
     public String getErrorMessage()
     {
 
