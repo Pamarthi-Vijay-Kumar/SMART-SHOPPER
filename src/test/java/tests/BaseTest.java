@@ -1,12 +1,16 @@
 package tests;
-
 import config.Configuration;
-import org.testng.annotations.Test;
+import org.testng.annotations.BeforeMethod;
+import org.testng.annotations.AfterMethod;
+import pages.LoginPage;
 
 public class BaseTest extends Configuration {
 
-    @Test
-    public void baseTest(){
-
+    @BeforeMethod
+    public void loginSetup() {
+        LoginPage lp=new LoginPage(driver);
+        lp.enterUsername("visual_user");
+        lp.enterPassword("secret_sauce");
+        lp.clickLogin();
     }
 }

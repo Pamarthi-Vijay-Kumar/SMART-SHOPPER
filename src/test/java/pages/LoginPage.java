@@ -19,11 +19,13 @@ public class LoginPage {
     {
         CommonExtensions.enter(driver,txtusername,username);
     }
-    public void enterPassword(String password) {
+    public void enterPassword(String password)
+    {
 
         CommonExtensions.enter(driver, txtpassword, password);
     }
-    public void clickLogin() {
+    public void clickLogin()
+    {
 
         CommonExtensions.click(driver, btnLogin);
     }
@@ -34,14 +36,17 @@ public class LoginPage {
         clickLogin();
 
     }
-    public String getErrorMessage() {
+    public String getErrorMessage()
+    {
 
         WebElement error = CommonExtensions.visible(driver, lblErrorMessage);
         return error.getText();
     }
-    public void closeErrorMessage() {
+    public void closeErrorMessage()
+    {
+
         CommonExtensions.click(driver, btnErrorClose);
     }
 }
 
-}
+
