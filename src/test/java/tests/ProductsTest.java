@@ -5,16 +5,13 @@ import org.testng.annotations.Test;
 import pages.ProductPage;
 
 public class ProductsTest extends BaseTest{
-//    ProductPage pp;
-//
-//    @BeforeMethod
-//    public void initialize(){
-//        pp=new ProductPage(driver);
-//    }
+    ProductPage pp;
+    @BeforeMethod
+    public void initialize(){
+        pp=new ProductPage(driver);
+    }
     @Test
-    public void productpageTest(){
-        ProductPage pp=new ProductPage(driver);
+    public void display(){
         pp.display_title();
-
     }
 }
