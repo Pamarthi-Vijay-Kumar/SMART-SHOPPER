@@ -7,6 +7,7 @@ import org.openqa.selenium.WebDriver;
 public class CheckoutOverviewPage {
     private WebDriver driver;
     public CheckoutOverviewPage(WebDriver driver){
+
         this.driver=driver;
     }
 
@@ -46,6 +47,7 @@ public class CheckoutOverviewPage {
         System.out.println("-----------------------------------");
     }
     public void finsh(){
+
         CommonExtensions.click(driver,finishbtn);
     }
 
