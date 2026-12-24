@@ -10,7 +10,7 @@ public class LoginPage {
     private By txtusername=By.id("user-name");
     private By txtpassword=By.id("password");
     private By btnLogin=By.id("login-button");
-    private By lblErrorMessage =By.cssSelector("[data-test='error']");
+    private By lblErrorMessage =By.xpath("//h3[contains(text(),'Epic sadface: Username and password do not match a')]");
     private By btnErrorClose = By.cssSelector(".error-button");
     public LoginPage(WebDriver driver) {
         this.driver = driver;
@@ -19,6 +19,7 @@ public class LoginPage {
     {
         CommonExtensions.enter(driver,txtusername,username);
     }
+
     public void enterPassword(String password)
     {
 
@@ -28,6 +29,7 @@ public class LoginPage {
     {
 
         CommonExtensions.click(driver, btnLogin);
+
     }
     public void login(String username,String password)
     {
@@ -36,11 +38,17 @@ public class LoginPage {
         clickLogin();
 
     }
-    public String getErrorMessage()
+    public String url(){
+        return CommonExtensions.geturl(driver);
+    }
+    public void getErrorMessage()
     {
 
-        WebElement error = CommonExtensions.visible(driver, lblErrorMessage);
-        return error.getText();
+        String error = CommonExtensions.print(driver, lblErrorMessage);
+        if(error.equals("Epic sadface: Username and password do not match any user in this service")){
+            closeErrorMessage();
+        }
+        System.out.println("Enter Valid Credentials");
     }
     public void closeErrorMessage()
     {
