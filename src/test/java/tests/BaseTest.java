@@ -9,7 +9,7 @@ public class BaseTest extends Configuration {
     @BeforeMethod
     public void loginSetup() {
         LoginPage lp=new LoginPage(driver);
-        lp.enterUsername("standard_user");
+        lp.enterUsername("visual_user");
         lp.enterPassword("secret_sauce");
         lp.clickLogin();
     }
