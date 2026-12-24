@@ -36,6 +36,34 @@ public class ProductPage
         select.selectByValue(text);
     }
 
+    public void perform_add_to_cart(String product_name)
+    {
+        for (WebElement product : products) {
+            // Product name
+            String name = product.findElement(
+                    By.className("inventory_item_name")
+            ).getText();
+
+            // Product description
+            String description = product.findElement(
+                    By.className("inventory_item_desc")
+            ).getText();
+
+            // Product price
+            String price = product.findElement(
+                    By.className("inventory_item_price")
+            ).getText();
+
+            WebElement add_to_cart = driver.findElement(By.className("btn btn_primary btn_small btn_inventory "));
+
+            if(name.equals(product_name))
+            {
+                add_to_cart.click();
+            }
+
+        }
+    }
+
     public void eneter_product_name(String product_name) {
         for (WebElement product : products) {
 
@@ -70,8 +98,5 @@ public class ProductPage
     {
         System.out.println(driver.findElement(By.xpath("//*[@id=\"header_container\"]/div[1]/div[2]/div")));
     }
-
-
-
 
 }
