@@ -10,16 +10,23 @@ import java.util.List;
 
 public class ProductPage
 {
-    WebDriver driver;
+    private WebDriver driver;
 
-    ProductPage(WebDriver driver)
+    List<WebElement> products;
+    WebElement filterDD;
+
+    public ProductPage(WebDriver driver)
     {
+
         this.driver=driver;
+
+        products=driver.findElements(By.className("inventory_item"));
+        filterDD=driver.findElement(By.xpath("//*[@id='header_container']/div[2]/div/span/select"));
     }
 
-    private List<WebElement> products=driver.findElements(By.className("inventory_item"));
 
-    WebElement filterDD=driver.findElement(By.xpath("//*[@id=\"header_container\"]/div[2]/div/span/select"));
+
+
 
     Select select = new Select(filterDD);
 

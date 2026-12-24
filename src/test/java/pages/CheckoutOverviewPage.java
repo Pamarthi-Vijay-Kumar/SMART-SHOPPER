@@ -12,7 +12,7 @@ public class CheckoutOverviewPage {
 
     private By header=By.xpath("//div[@class='header_secondary_container']");
     private By listprdct=By.xpath("(//div[@class='cart_item_label'])");
-    private By txt1=By.xpath("//div[normalize-space()='Payment Information:']");
+    private By txt1=By.cssSelector("div[data-test='payment-info-label']");
     private By txt2=By.cssSelector("div[data-test='payment-info-value']");
     private By txt3=By.cssSelector("div[data-test='shipping-info-label']");
     private By txt4=By.cssSelector("div[data-test='shipping-info-value']");

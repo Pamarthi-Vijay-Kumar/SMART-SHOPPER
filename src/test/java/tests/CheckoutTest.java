@@ -10,6 +10,7 @@ public class CheckoutTest extends BaseTest{
     CheckoutInformationPage ci;
     CartPage cp;
     CheckoutOverviewPage co;
+
     @BeforeMethod
     public void initializePage() {
         ci = new CheckoutInformationPage(driver);
