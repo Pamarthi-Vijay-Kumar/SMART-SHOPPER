@@ -17,7 +17,7 @@ public class LoginTest extends Configuration {
     @Test
     public void loginTest(){
         lp.enterUsername("standard_user");
-        lp.enterPassword("secret_auce");
+        lp.enterPassword("secret_sauce");
         lp.clickLogin();
         Assert.assertEquals(lp.url(),"https://www.saucedemo.com/inventory.html");
     }
