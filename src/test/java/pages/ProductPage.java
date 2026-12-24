@@ -12,7 +12,7 @@ import java.util.List;
 public class ProductPage {
 
     private WebDriver driver;
-
+    List<WebElement> products;
     public ProductPage(WebDriver driver) {
         this.driver = driver;
     }
@@ -25,7 +25,7 @@ public class ProductPage {
     private By productPriceLocator = By.className("inventory_item_price");
     private By addToCartLocator = By.className("btn_inventory");
     private By pageTitleLocator = By.className("title");
-
+    private By clicklnk=By.xpath("//div[normalize-space()='Sauce Labs Backpack']");
     // Filter dropdown
     public void filterByIndex(int index) {
         WebElement filterDD = driver.findElement(filterLocator);
@@ -44,11 +44,14 @@ public class ProductPage {
         Select select = new Select(filterDD);
         select.selectByValue(value);
     }
+    public void clickpdetails(){
+        CommonExtensions.click2(products.get(2));
+    }
 
     // Add a particular product to cart
     public void perform_add_to_cart(String product_name) {
 
-        List<WebElement> products =
+        products =
                 driver.findElements(productsLocator);
 
         for (WebElement product : products) {
