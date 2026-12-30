@@ -7,12 +7,13 @@ import org.openqa.selenium.WebDriver;
 public class CheckoutOverviewPage {
     private WebDriver driver;
     public CheckoutOverviewPage(WebDriver driver){
+
         this.driver=driver;
     }
 
     private By header=By.xpath("//div[@class='header_secondary_container']");
     private By listprdct=By.xpath("(//div[@class='cart_item_label'])");
-    private By txt1=By.xpath("//div[normalize-space()='Payment Information:']");
+    private By txt1=By.cssSelector("div[data-test='payment-info-label']");
     private By txt2=By.cssSelector("div[data-test='payment-info-value']");
     private By txt3=By.cssSelector("div[data-test='shipping-info-label']");
     private By txt4=By.cssSelector("div[data-test='shipping-info-value']");
@@ -46,6 +47,7 @@ public class CheckoutOverviewPage {
         System.out.println("-----------------------------------");
     }
     public void finsh(){
+
         CommonExtensions.click(driver,finishbtn);
     }
 

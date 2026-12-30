@@ -1,8 +1,10 @@
 package tests;
 import config.Configuration;
+import org.openqa.selenium.chrome.ChromeOptions;
 import org.testng.annotations.BeforeMethod;
 import org.testng.annotations.AfterMethod;
 import pages.LoginPage;
+import java.util.*;
 
 public class BaseTest extends Configuration {
 

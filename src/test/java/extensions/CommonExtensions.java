@@ -31,8 +31,14 @@ public class CommonExtensions {
         wait(driver).until(ExpectedConditions.presenceOfAllElementsLocatedBy(locator));
         return driver.findElements(locator);
     }
+    public static String geturl(WebDriver driver){
+        return driver.getCurrentUrl();
+    }
     public static void click(WebDriver driver, By locator) {
         wait(driver).until(ExpectedConditions.elementToBeClickable(locator)).click();
+    }
+    public static void click2(WebElement ele){
+        ele.click();
     }
     public static String print(WebDriver driver,By locator){
         return wait(driver).until(ExpectedConditions.elementToBeClickable(locator)).getText();
