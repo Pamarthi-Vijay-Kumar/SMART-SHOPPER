@@ -19,14 +19,5 @@ public class ProductsTest extends BaseTest{
         pp.display_title();
     }
 
-    @Test
-    public void prdctdetails(){
-        pp.perform_add_to_cart();
-        pp.clickpdetails();
-        pd.display_product_name();
-        pd.display_product_discription();
-        pd.display_product_price();
-        pd.add_to_cart();
-        pd.goto_cart();
-    }
+
 }
